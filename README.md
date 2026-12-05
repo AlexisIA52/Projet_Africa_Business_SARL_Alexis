@@ -30,4 +30,4 @@ Les diagrammes de modélisation ont été réalisés sur **Lucidchart**. Vous po
 *Inclus : Cas d'Utilisation, Classes, Séquence, Activité et Déploiement.*
 
 ---
-*Projet académique réalisé dans le cadre de la formation GMM2 à l'UNSTIM.
+*Projet académique réalisé dans le cadre de la formation GMM2 à l'UNSTIM.*
